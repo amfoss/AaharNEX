@@ -4,7 +4,7 @@
 
 ### 1. Introduction
 
-An open-source, intelligent nutrition tracking application designed to simplify everyday meal logging, with particular emphasis on Indian food, regional cuisines and homemade meals.
+AaharNEX is an open-source, offline-first smart nutrition tracker with particular emphasis on Indian food, regional cuisines; offering AI food recognition, Hinglish meal logging, personalized portions & ICMR-validated accuracy for Bharat
 
 The application combines AI-assisted photo recognition, natural-language meal logging, personalized portion measurements, deterministic nutritional calculations and a community-driven food knowledge base.
 
