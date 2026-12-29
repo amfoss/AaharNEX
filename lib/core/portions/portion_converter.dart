@@ -14,6 +14,12 @@ final class PortionConverter {
     weights[(weight.foodId, weight.unit)] = weight;
   }
 
+  /// Looks up the active serving weight (personal override first) for [unit].
+  ServingWeight? weightFor(String foodId, ServingUnit unit) {
+    final key = (foodId, unit);
+    return _personal[key] ?? _documented[key];
+  }
+
   /// Returns null when the caller must ask for grams or a food-specific weight.
   MealItem? resolve({
     required Food food,
